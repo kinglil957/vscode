@@ -110,7 +110,7 @@
     "node-pty": "1.1.0-beta35",
     "open": "^10.1.2",
     "tas-client-umd": "0.2.0",
-    "undici": "^7.9.0",
+    "undici": "^7.22.0",
     "v8-inspect-profiler": "^0.1.1",
     "vscode-oniguruma": "1.7.0",
     "vscode-regexpp": "^3.1.0",
@@ -119,7 +119,7 @@
     "yazl": "^2.4.3"
   },
   "devDependencies": {
-    "@playwright/test": "^1.53.2",
+    "@playwright/test": "^1.58.2",
     "@stylistic/eslint-plugin-ts": "^2.8.0",
     "@types/cookie": "^0.3.3",
     "@types/debug": "^4.1.5",
@@ -167,8 +167,8 @@
     "event-stream": "3.3.4",
     "fancy-log": "^1.3.3",
     "file-loader": "^6.2.0",
-    "glob": "^5.0.13",
-    "gulp": "^4.0.0",
+    "glob": "^12.0.0",
+    "gulp": "^5.0.1",
     "gulp-azure-storage": "^0.12.1",
     "gulp-bom": "^3.0.0",
     "gulp-buffer": "0.0.2",
@@ -216,12 +216,12 @@
     "typescript": "^6.0.0-dev.20250922",
     "typescript-eslint": "^8.39.0",
     "util": "^0.12.4",
-    "webpack": "^5.94.0",
+    "webpack": "^5.105.2",
     "webpack-cli": "^5.1.4",
     "webpack-stream": "^7.0.0",
     "xml2js": "^0.5.0",
     "yaserver": "^0.4.0",
-    "zx": "^8.7.0"
+    "zx": "^8.8.5"
   },
   "overrides": {
     "node-gyp-build": "4.8.1",
